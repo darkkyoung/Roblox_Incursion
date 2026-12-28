@@ -13,6 +13,9 @@
 - [04 — 초능력 가챠 및 상대 지구 비행](docs/concept-art/04_power_gacha_and_flight.webp)
 - [05 — 파괴·충돌·다음 인커전](docs/concept-art/05_endings_and_next_round.webp)
 - [06 — 인게임 HUD](docs/concept-art/06_hud_design.webp)
+- [07 — B 방식: 실제 플레이 영역](docs/concept-art/07_playable_cap.webp)
+- [08 — B 방식: 두 지구의 대향 전장](docs/concept-art/08_facing_planets.webp)
+- [09 — B 방식: 플레이어 시점](docs/concept-art/09_ground_view.webp)
 
 콘셉트 이미지는 목표 아트 방향을 보여주는 AI 생성 시안이며, 현재 엔진의 실제 촬영 화면이 아닙니다.
 

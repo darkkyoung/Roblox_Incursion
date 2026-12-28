@@ -13,5 +13,8 @@
 | [04](concept-art/04_power_gacha_and_flight.webp) | 초능력 가챠 / 비행 | 오리지널 능력 선택 UI, 두 지구 사이 이동 |
 | [05](concept-art/05_endings_and_next_round.webp) | 적 행성 파괴 / 양측 충돌 / 새 라운드 | 세 가지 결말과 파편화가 명확히 다름 |
 | [06](concept-art/06_hud_design.webp) | 인게임 HUD | 양측 HP/거리 또는 충돌 타이머/레벨/핫바·재화 |
+| [07](concept-art/07_playable_cap.webp) | B 방식: 실제 플레이 영역 | 구 전체 외형, 평탄한 원형 전장과 주변 경계 |
+| [08](concept-art/08_facing_planets.webp) | B 방식: 마주 보는 두 지구 | 각 전장은 반대 방향으로 배치, 상대 행성과 사이 공간 |
+| [09](concept-art/09_ground_view.webp) | B 방식: 플레이어 시점 | 평탄한 자기 지구의 중앙과 하늘을 덮는 적 전장 |
 
 모든 이미지는 목표 콘셉트 아트이며, 엔진 캡처가 아니다. 이미지 안 수치 및 UI의 일부 문구는 예시이며 실제 코드 규칙의 기준이 아니다.
