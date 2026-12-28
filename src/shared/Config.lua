@@ -1,0 +1,31 @@
+local C = {
+    RoundSeconds = 180,
+    IntermissionSeconds = 8,
+    StartHP = 1000,
+    MaxDefenseLevel = 5,
+    MiningYield = 25,
+    MiningCooldown = 2,
+    AttackCooldown = 3,
+    RaidCooldown = 8,
+    MaxActionRate = 8,
+    StartResources = 100,
+    WeaponRollCost = 75,
+    PowerRollCost = 150,
+    PowerSeconds = 30,
+    TechCost = 100,
+    DefenseCost = 100,
+    PlanetRadius = 80,
+    StartSeparation = 600,
+    EndSeparation = 160,
+    WeaponTable = {
+        { name = "Pulse Launcher", weight = 65, damage = 35 },
+        { name = "Nova Interceptor", weight = 28, damage = 60 },
+        { name = "Singularity Cannon", weight = 7, damage = 110 },
+    },
+    PowerTable = {
+        { name = "Arc Flight", weight = 65, damage = 50 },
+        { name = "Gravity Shift", weight = 28, damage = 90 },
+        { name = "Plasma Ascendant", weight = 7, damage = 160 },
+    },
+}
+return C

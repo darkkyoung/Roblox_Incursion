@@ -1,0 +1,9 @@
+{
+  "name": "INCURSION",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": { "Incursion": { "$path": "src/shared" } },
+    "ServerScriptService": { "IncursionServer": { "$path": "src/server" } },
+    "StarterPlayer": { "StarterPlayerScripts": { "IncursionClient": { "$path": "src/client" } } }
+  }
+}

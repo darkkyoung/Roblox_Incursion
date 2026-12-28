@@ -1,0 +1,39 @@
+# Development roadmap / implementation status
+
+## Phase 0 — Concept and technical prototype (current)
+- [x] Owner requirements and original art direction.
+- [x] Rojo hierarchy, server-owned rule module, resource mining, weighted gacha, temporary duration, mitigation, planet XP.
+- [x] Victory vs collision and same-server next-round rules.
+- [x] Voxel damage display, approaching world positions, rough HUD, raid teleport placeholder.
+- [x] Deterministic Lua 5.4 rule tests.
+- [ ] Roblox Studio build / actual game runtime validation (requires Studio/Rojo).
+- [ ] Actual rendered missile/flight combat, physics spherical gravity, breakaway physics, server matchmaking, persistence.
+
+## Phase 1 — Vertical slice
+- Design walkable curved mini-Earth with either local gravity controller or upper-surface gameplay; choose based on device tests.
+- Terrain sectors with collision geometry, damage impact location and detached debris. Destroyed facility disables production.
+- Mining tools + ore spawning, inventory, factory automation, networked build placement.
+- Weapon aiming and fictional projectile visuals, anti-air target tracking, shield energy, electric tower behavior.
+- Real player-controlled aircraft and limited-duration hero flight. Validate movement, hit and cooldown server-side.
+- Test two clients. Measure FPS, instance counts, replication bandwidth, server frame time and mobile controls.
+
+## Phase 2 — Competitive continuation
+- Universe/planet durable IDs, DataStores with atomic progression.
+- Matchmaking queue by level with bounded widening; reserved servers; prevent duplicated rounds and reward replay.
+- Winner persistence, repair economy, defeat/rejoin rules, offline protection, per-round contribution.
+- Rank and season system separate from persistent progression.
+- Server-side authoritative costs, probability display, exploit resistance, rate limits and integration tests.
+
+## Phase 3 — Launch polish
+- Replace blockout with art-directed original 3D assets and effects. Design UI responsive to desktop/tablet/mobile.
+- Tutorial, accessibility, settings, sound and quality controls.
+- Session recovery, player reporting, moderation, live metrics, rollback and load testing.
+
+## Prototype limitations
+- Standard upright Roblox gravity; surface hubs approximated as flat pads on voxel spheres.
+- Damage removes rendered chunks in a deterministic order; no hit-located craters, physical debris or destructible buildings yet.
+- Attack is an abstract, server-approved damage action without actual projectile; defense mitigates it numerically.
+- Raid is a teleport prototype; it is not the intended flight implementation.
+- Resources one crystal currency, no persistent inventory/save/account progression.
+- Identical two teams inside one server; repeat opponent is mocked and does not contain matchmaking across servers.
+- Final art and all balance values remain open to owner feedback.
