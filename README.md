@@ -2,12 +2,15 @@
 
 > **FILAMENT** · Roblox · 원형 행성 생존 경쟁 (Planet Survival RPG / Tycoon PvP)
 
-## v0.1.1 · Phase 1-A 개선판
+## v0.1.2 · 행성 간 중력 전환
 
-**[INCURSION-v0.1.1.rbxl 바로 다운로드](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.1.rbxl)** · [조작법 및 검증 기록](docs/PHASE_1A_V0_1_1.md)
+**[INCURSION-v0.1.2.rbxl 바로 다운로드](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.2.rbxl)** · [조작법 및 검증 기록](docs/PHASE_1A_V0_1_2.md)
 
 Studio에서 RBXL을 열고 F5로 시작합니다. 기본 Roblox 아바타로 둥근 지구 표면을 걸으며, **스페이스바를 두 번** 눌러 자유 비행을 켜거나 끕니다. 비행 중 Space는 상승, Shift는 하강, V는 1인칭/3인칭 전환입니다. 비행을 끄면 중력권에서는 자연 낙하하고, 중력권 밖에서는 관성으로 이동합니다. 우주 체류가 길어지면 사망 후 본진에 리스폰합니다. 먼 지구가 하늘에 보이도록 전용 거리 렌더링을 적용했습니다.
 
+두 중력권이 겹칠 때 중앙면을 지나 반대편으로 20 stud 들어가면 중력이 바뀝니다. 한쪽의 중력권만 남으면 해당 지구의 중력을 바로 적용합니다. Studio의 H 메뉴에서 중앙면 거리와 판정 결과를 볼 수 있습니다.
+
+- [v0.1.1 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.1.rbxl) · [문서](docs/PHASE_1A_V0_1_1.md) (보존)
 - [v0.1.0 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.0.rbxl) · [문서](docs/PHASE_1A_V0_1_0.md) (보존)
 - [v0.0.1 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.0.1.rbxl) (보존)
 
