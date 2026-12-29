@@ -34,10 +34,12 @@ Studio에서 RBXL을 열고 F5로 시작합니다. 기본 Roblox 아바타로 �
 - [09 — B 방식: 플레이어 시점](docs/concept-art/09_ground_view.webp)
 - [10 — 수직 상하 대치](docs/concept-art/10_vertical_opposition.webp)
 - [11 — 45도 대각선 대치](docs/concept-art/11_diagonal_opposition.webp)
+- [12 — 산맥과 완만한 초원, 시작 시점](docs/concept-art/12_spawn_meadow_mountains.webp)
 
 콘셉트 이미지는 목표 아트 방향을 보여주는 AI 생성 시안이며, 현재 엔진의 실제 촬영 화면이 아닙니다.
 
 ## 문서
+- [v0.1.3 지상 시작 화면 콘셉트 및 지형 개선 설계 (개발 전)](docs/PHASE_1A_V0_1_3_TERRAIN_DESIGN.md)
 - [Phase 1 — Planetary Warfare 상세 구현 설계](docs/PHASE_1_PLANETARY_WARFARE.md)
 - [게임 디자인 문서](docs/GAME_DESIGN.md)
 - [행성·중력·10분 라운드 상세 설계 (초안)](docs/PLANET_COMBAT_DESIGN_V0_2.md)
