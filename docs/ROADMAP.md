@@ -9,13 +9,13 @@
 - [ ] Roblox Studio build / actual game runtime validation (requires Studio/Rojo).
 - [ ] Actual rendered missile/flight combat, physics spherical gravity, breakaway physics, server matchmaking, persistence.
 
-## Phase 1 — Vertical slice
-- Design walkable curved mini-Earth with either local gravity controller or upper-surface gameplay; choose based on device tests.
-- Terrain sectors with collision geometry, damage impact location and detached debris. Destroyed facility disables production.
-- Mining tools + ore spawning, inventory, factory automation, networked build placement.
-- Weapon aiming and fictional projectile visuals, anti-air target tracking, shield energy, electric tower behavior.
-- Real player-controlled aircraft and limited-duration hero flight. Validate movement, hit and cooldown server-side.
-- Test two clients. Measure FPS, instance counts, replication bandwidth, server frame time and mobile controls.
+## Phase 1 — Planetary Warfare (1v1, design approved for mode; implementation not started)
+[Detailed Phase 1 implementation design](PHASE_1_PLANETARY_WARFARE.md), target v0.1.0.
+- P1-A: vertically opposing globes, local gravity/camera, actual flight/landing, timed approach.
+- P1-B: three resources, manual/automated mining, energy, free building and upgrades, player/planet XP.
+- P1-C: actual fictional projectiles, shield/AA/electric defense, controllable fighter, temporary power gacha, impact-located terrain and facility destruction.
+- P1-D: 600s 1v1, victory/collision, in-session continuation and HUD, server-side validation, Studio 2-client tests/performance measurements.
+- Keep v0.0.1 intact. No implementation started as of design update.
 
 ## Phase 2 — Competitive continuation
 - Universe/planet durable IDs, DataStores with atomic progression.

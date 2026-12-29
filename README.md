@@ -2,7 +2,7 @@
 
 > **FILAMENT** · Roblox · 원형 행성 생존 경쟁 (Planet Survival RPG / Tycoon PvP)
 
-두 평행 지구가 시간 제한 안에 충돌합니다. 플레이어는 자원을 채굴하고 기술·무기·방어 시설을 강화하며, 일시적 초능력으로 상대 지구를 공격합니다. 상대 지구를 먼저 파괴한 행성은 성장 상태를 유지한 채 비슷한 레벨의 새 상대와 만나 경쟁을 이어갑니다.
+메인 모드는 **1 VS 1**입니다. 두 평행 지구가 시간 제한 안에 충돌합니다. 플레이어는 자원을 채굴하고 기술·무기·방어 시설을 강화하며, 일시적 초능력으로 상대 지구를 공격합니다. 상대 지구를 먼저 파괴한 행성은 성장 상태를 유지한 채 비슷한 레벨의 새 상대와 만나 경쟁을 이어갑니다.
 
 ![INCURSION key art](docs/concept-art/01_key_art.webp)
 
@@ -22,6 +22,7 @@
 콘셉트 이미지는 목표 아트 방향을 보여주는 AI 생성 시안이며, 현재 엔진의 실제 촬영 화면이 아닙니다.
 
 ## 문서
+- [Phase 1 — Planetary Warfare 상세 구현 설계 (개발 전)](docs/PHASE_1_PLANETARY_WARFARE.md)
 - [게임 디자인 문서](docs/GAME_DESIGN.md)
 - [행성·중력·10분 라운드 상세 설계 (초안)](docs/PLANET_COMBAT_DESIGN_V0_2.md)
 - [1v1 경제·성장·라운드 지속 설계 (초안)](docs/ECONOMY_PROGRESSION_V0_3.md)
