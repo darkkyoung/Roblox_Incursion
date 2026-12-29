@@ -24,6 +24,7 @@
 ## 문서
 - [게임 디자인 문서](docs/GAME_DESIGN.md)
 - [행성·중력·10분 라운드 상세 설계 (초안)](docs/PLANET_COMBAT_DESIGN_V0_2.md)
+- [1v1 경제·성장·라운드 지속 설계 (초안)](docs/ECONOMY_PROGRESSION_V0_3.md)
 - [아트 방향 및 장면별 명세](docs/ART_DIRECTION.md)
 - [개발 로드맵·검증 및 구현 범위](docs/ROADMAP.md)
 
