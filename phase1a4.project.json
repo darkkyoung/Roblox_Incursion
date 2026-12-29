@@ -1,0 +1,10 @@
+{
+  "name":"INCURSION 0.1.4",
+  "tree":{
+    "$className":"DataModel",
+    "Workspace":{"$className":"Workspace","$properties":{"Gravity":160,"StreamingEnabled":false,"FallenPartsDestroyHeight":-50000}},
+    "ReplicatedStorage":{"PlanetLab":{"$path":"phase1a4/shared"}},
+    "ServerScriptService":{"PlanetServer":{"$path":"phase1a4/server"}},
+    "StarterPlayer":{"$properties":{"EnableMouseLockOption":false},"StarterPlayerScripts":{"PlanetClient":{"$path":"phase1a4/client"}}}
+  }
+}

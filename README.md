@@ -2,17 +2,19 @@
 
 > **FILAMENT** · Roblox · 원형 행성 생존 경쟁 (Planet Survival RPG / Tycoon PvP)
 
-## v0.1.3 · 산맥으로 둘러싸인 초원
+## v0.1.4 · 자유 비행 및 행성 외관 개선
 
-**[INCURSION-v0.1.3.rbxl 바로 다운로드](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.3.rbxl)** · [조작법 및 검증 기록](docs/PHASE_1A_V0_1_3.md)
+**[INCURSION-v0.1.4.rbxl 바로 다운로드](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.4.rbxl)** · [조작법 및 검증 기록](docs/PHASE_1A_V0_1_4.md)
 
-Roblox Studio에서 파일을 열고 **F5**로 시작합니다. 두 지구 모두 기본 Roblox 캐릭터로 초원을 걷고 점프할 수 있습니다. 스폰 패드 앞에는 코어와 광맥이 보이고 산맥 너머로 비행할 수 있습니다. 기본 전장 지름은 600 stud이며 Studio에서 **T**로 800 stud와 비교할 수 있습니다.
+Roblox Studio에서 RBXL을 열고 **F5**로 시작합니다. 두 지구의 기본 보행, 산맥으로 둘러싸인 초원, 10분 접근, 20 stud 중력 전환, 생존 범위를 유지합니다.
 
-**Space 두 번**으로 자유 비행을 켜거나 끕니다. 비행 중 Space는 상승, Shift는 하강, V는 1인칭과 3인칭 전환입니다. 비행을 끄면 중력권에서는 낙하하고 그 밖에서는 관성으로 이동합니다. 중력권이 겹칠 때는 중앙면을 20 stud 넘어가야 중력이 바뀝니다.
+3인칭 카메라는 지형 아래로 내려가지 않도록 시선 경로를 제한합니다. Space 두 번으로 비행을 켜고 끄며, WASD와 마우스 시선 방향으로 비행합니다. Space는 상승, Shift는 하강입니다. 이동할 때 몸이 시선과 속도 변화에 맞춰 기울고 팔을 앞으로 뻗습니다. 비행에는 가감속과 관성이 적용되며 지면 접촉 시 자동으로 해제됩니다.
 
-두 지구 주변과 그 사이에서는 체류 시간 제한이 없습니다. 전장을 벗어난 채 10초가 지나면 본진에서 다시 시작합니다. 그 전에 돌아오면 카운트가 취소됩니다.
+비행 해제 후 중력권에서는 빠르게 낙하하고 그 밖에서는 관성으로 이동합니다. 두 지구 사이에서 체류할 수 있으며 범위를 벗어나면 10초 복귀 시간이 주어집니다. 최종 충돌과 파괴 연출은 아직 구현하지 않았습니다.
 
 ### 이전 빌드
+
+- [v0.1.3 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.3.rbxl) · [문서](docs/PHASE_1A_V0_1_3.md) (보존)
 
 - [v0.1.2 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.2.rbxl) · [문서](docs/PHASE_1A_V0_1_2.md) (보존)
 - [v0.1.1 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.1.rbxl) · [문서](docs/PHASE_1A_V0_1_1.md) (보존)
@@ -44,6 +46,7 @@ Roblox Studio에서 파일을 열고 **F5**로 시작합니다. 두 지구 모�
 콘셉트 이미지는 목표 아트 방향을 보여주는 AI 생성 시안이며, 현재 엔진의 실제 촬영 화면이 아닙니다.
 
 ## 문서
+- [v0.1.4 카메라, 비행, 지형 개선 및 검증](docs/PHASE_1A_V0_1_4.md)
 - [v0.1.3 구현 범위, 조작과 시험 방법](docs/PHASE_1A_V0_1_3.md)
 - [v0.1.3 지상 시작 화면 콘셉트 및 지형 개선 설계 (개발 전)](docs/PHASE_1A_V0_1_3_TERRAIN_DESIGN.md)
 - [Phase 1 — Planetary Warfare 상세 구현 설계](docs/PHASE_1_PLANETARY_WARFARE.md)

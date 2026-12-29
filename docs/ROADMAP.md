@@ -10,12 +10,12 @@
 - [ ] Actual rendered missile/flight combat, physics spherical gravity, breakaway physics, server matchmaking, persistence.
 
 ## Phase 1 — Planetary Warfare (1v1, Phase 1-A available)
-[Detailed Phase 1 implementation design](PHASE_1_PLANETARY_WARFARE.md), [v0.1.3 terrain and survival notes](PHASE_1A_V0_1_3.md).
-- P1-A (v0.1.3, Studio playtest pending) includes native avatar walking on both meadows, mountain boundaries, free flight, gravity switching, timed approach and a shared safe region.
+[Detailed Phase 1 implementation design](PHASE_1_PLANETARY_WARFARE.md), [v0.1.4 flight and visual polish](PHASE_1A_V0_1_4.md).
+- P1-A (v0.1.4, new Studio playtest pending) includes native avatar walking on both meadows, mountain boundaries, free flight, gravity switching, timed approach and a shared safe region. v0.1.4 adds camera surface clearance, smooth look-directed flight, avatar pose and automatic surface landing.
 - P1-B: three resources, manual/automated mining, energy, free building and upgrades, player/planet XP.
 - P1-C: actual fictional projectiles, shield/AA/electric defense, controllable fighter, temporary power gacha, impact-located terrain and facility destruction.
 - P1-D: 600s 1v1, victory/collision, in-session continuation and HUD, server-side validation, Studio 2-client tests/performance measurements.
-- The previous src tree and default.project.json remain intact. Sources and builds through v0.1.2 are preserved. Build v0.1.3 with phase1a3/tools/build.py and phase1a3.project.json.
+- The previous src tree and default.project.json remain intact. Sources and builds through v0.1.3 are preserved. Build v0.1.4 with phase1a4/tools/build.py and phase1a4.project.json.
 
 ## Phase 2 — Competitive continuation
 - Universe/planet durable IDs, DataStores with atomic progression.
