@@ -2,3 +2,4 @@
 *.rbxlx
 *.rbxl.lock
 .DS_Store
+!builds/INCURSION-v*.rbxl

@@ -1,6 +1,6 @@
 # Development roadmap / implementation status
 
-## Phase 0 — Concept and technical prototype (current)
+## Phase 0 — Concept and technical prototype (archived v0.0.1)
 - [x] Owner requirements and original art direction.
 - [x] Rojo hierarchy, server-owned rule module, resource mining, weighted gacha, temporary duration, mitigation, planet XP.
 - [x] Victory vs collision and same-server next-round rules.
@@ -9,13 +9,13 @@
 - [ ] Roblox Studio build / actual game runtime validation (requires Studio/Rojo).
 - [ ] Actual rendered missile/flight combat, physics spherical gravity, breakaway physics, server matchmaking, persistence.
 
-## Phase 1 — Planetary Warfare (1v1, design approved for mode; implementation not started)
-[Detailed Phase 1 implementation design](PHASE_1_PLANETARY_WARFARE.md), target v0.1.0.
-- P1-A: vertically opposing globes, local gravity/camera, actual flight/landing, timed approach.
+## Phase 1 — Planetary Warfare (1v1, Phase 1-A available)
+[Detailed Phase 1 implementation design](PHASE_1_PLANETARY_WARFARE.md), [v0.1.0 flight test and validation notes](PHASE_1A_V0_1_0.md).
+- P1-A (v0.1.0, Studio playtest pending): vertically opposing globes, local gravity/camera, actual flight/landing, timed approach.
 - P1-B: three resources, manual/automated mining, energy, free building and upgrades, player/planet XP.
 - P1-C: actual fictional projectiles, shield/AA/electric defense, controllable fighter, temporary power gacha, impact-located terrain and facility destruction.
 - P1-D: 600s 1v1, victory/collision, in-session continuation and HUD, server-side validation, Studio 2-client tests/performance measurements.
-- Keep v0.0.1 intact. No implementation started as of design update.
+- The previous src tree and default.project.json remain intact. Use phase1a.project.json for the new runtime.
 
 ## Phase 2 — Competitive continuation
 - Universe/planet durable IDs, DataStores with atomic progression.

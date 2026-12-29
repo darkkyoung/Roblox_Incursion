@@ -1,0 +1,10 @@
+{
+  "name":"INCURSION 0.1.0",
+  "tree":{
+    "$className":"DataModel",
+    "Workspace":{"$className":"Workspace","$properties":{"Gravity":0,"StreamingEnabled":false,"FallenPartsDestroyHeight":-10000}},
+    "ReplicatedStorage":{"FlightLab":{"$path":"phase1a/shared"}},
+    "ServerScriptService":{"FlightServer":{"$path":"phase1a/server"}},
+    "StarterPlayer":{"StarterPlayerScripts":{"FlightClient":{"$path":"phase1a/client"}}}
+  }
+}
