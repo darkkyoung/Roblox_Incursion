@@ -2,13 +2,16 @@
 
 > **FILAMENT** · Roblox · 원형 행성 생존 경쟁 (Planet Survival RPG / Tycoon PvP)
 
-## v0.1.0 · Phase 1-A 행성 이동 시험판
+## v0.1.1 · Phase 1-A 개선판
 
-**[INCURSION-v0.1.0.rbxl 바로 다운로드](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.0.rbxl)** · [조작법 및 검증 기록](docs/PHASE_1A_V0_1_0.md) · [이전 v0.0.1 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.0.1.rbxl)
+**[INCURSION-v0.1.1.rbxl 바로 다운로드](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.1.rbxl)** · [조작법 및 검증 기록](docs/PHASE_1A_V0_1_1.md)
 
-PC용 Roblox Studio에서 다운로드한 파일을 열고 **F5**로 시작합니다. **V**로 머리 위 지구를 본 뒤 **G**로 건너가세요. 착륙하면 다시 **G**로 돌아올 수 있습니다. **F**로 수동 비행, **O**로 궤도 관찰, **H**로 시험 메뉴를 이용합니다. RBXL 실행에는 Rojo 설치가 필요 없습니다.
+Studio에서 RBXL을 열고 F5로 시작합니다. 기본 Roblox 아바타로 둥근 지구 표면을 걸으며, **스페이스바를 두 번** 눌러 자유 비행을 켜거나 끕니다. 비행 중 Space는 상승, Shift는 하강, V는 1인칭/3인칭 전환입니다. 비행을 끄면 중력권에서는 자연 낙하하고, 중력권 밖에서는 관성으로 이동합니다. 우주 체류가 길어지면 사망 후 본진에 리스폰합니다. 먼 지구가 하늘에 보이도록 전용 거리 렌더링을 적용했습니다.
 
-두 지구의 접근과 양방향 이동을 시험하는 독립 빌드입니다. 채굴·건설·전투 및 승패 처리는 후속 단계입니다. 초기 규칙 실험은 아래 v0.0.1에 보존했습니다. Studio 실기 검증은 아직 남아 있습니다.
+- [v0.1.0 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.1.0.rbxl) · [문서](docs/PHASE_1A_V0_1_0.md) (보존)
+- [v0.0.1 RBXL](https://raw.githubusercontent.com/darkkyoung/Roblox_Incursion/main/builds/INCURSION-v0.0.1.rbxl) (보존)
+
+이 시험판은 Phase 1-A 이동과 중력을 검증하기 위한 독립 빌드입니다. 채굴·건설·전투 및 승패 처리는 후속 단계입니다. 실제 Studio 렌더링 및 멀티플레이 실기 검증은 아직 남아 있습니다.
 
 ## 게임 목표
 

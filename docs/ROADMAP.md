@@ -10,12 +10,12 @@
 - [ ] Actual rendered missile/flight combat, physics spherical gravity, breakaway physics, server matchmaking, persistence.
 
 ## Phase 1 — Planetary Warfare (1v1, Phase 1-A available)
-[Detailed Phase 1 implementation design](PHASE_1_PLANETARY_WARFARE.md), [v0.1.0 flight test and validation notes](PHASE_1A_V0_1_0.md).
-- P1-A (v0.1.0, Studio playtest pending): vertically opposing globes, local gravity/camera, actual flight/landing, timed approach.
+[Detailed Phase 1 implementation design](PHASE_1_PLANETARY_WARFARE.md), [v0.1.1 curved-planet/flight revision and validation notes](PHASE_1A_V0_1_1.md).
+- P1-A (v0.1.1, Studio playtest pending): vertically opposing globes, local gravity/camera, actual flight/landing, timed approach.
 - P1-B: three resources, manual/automated mining, energy, free building and upgrades, player/planet XP.
 - P1-C: actual fictional projectiles, shield/AA/electric defense, controllable fighter, temporary power gacha, impact-located terrain and facility destruction.
 - P1-D: 600s 1v1, victory/collision, in-session continuation and HUD, server-side validation, Studio 2-client tests/performance measurements.
-- The previous src tree and default.project.json remain intact. Use phase1a.project.json for the new runtime.
+- The previous src tree and default.project.json remain intact. Both v0.0.1 and v0.1.0 source/builds remain intact. v0.1.1 uses phase1a1.project.json.
 
 ## Phase 2 — Competitive continuation
 - Universe/planet durable IDs, DataStores with atomic progression.
