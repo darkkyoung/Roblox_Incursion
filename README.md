@@ -16,6 +16,8 @@
 - [07 — B 방식: 실제 플레이 영역](docs/concept-art/07_playable_cap.webp)
 - [08 — B 방식: 두 지구의 대향 전장](docs/concept-art/08_facing_planets.webp)
 - [09 — B 방식: 플레이어 시점](docs/concept-art/09_ground_view.webp)
+- [10 — 수직 상하 대치](docs/concept-art/10_vertical_opposition.webp)
+- [11 — 45도 대각선 대치](docs/concept-art/11_diagonal_opposition.webp)
 
 콘셉트 이미지는 목표 아트 방향을 보여주는 AI 생성 시안이며, 현재 엔진의 실제 촬영 화면이 아닙니다.
 
